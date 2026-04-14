@@ -1,49 +1,70 @@
-import datetime
+# Women Safety Alert System
 
-EMERGENCY_CONTACT = rishavkumar221188@gmail.com
-YOUR_NAME = Rishav Singh
+A simple Python project that helps women in emergency situations 
+by triggering an SOS alert and logging it with timestamp.
 
-def log_alert():
-    with open("alert_log.txt", "a") as f:
-        time = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-        f.write(f"[{time}] SOS triggered by {YOUR_NAME}\n")
-    print("Alert saved to log file!")
+---
 
-def sos_alert():
-    print("\n*** SOS ALERT TRIGGERED ***")
-    print(f"Name: {YOUR_NAME}")
-    print(f"Emergency Contact: {EMERGENCY_CONTACT}")
-    print("Please call emergency services: 112")
-    log_alert()
+# About the Project
 
-def show_tips():
-    print("\n--- Safety Tips ---")
-    print("1. Stay in well-lit areas")
-    print("2. Share your location with trusted contacts")
-    print("3. Keep emergency numbers saved")
-    print("4. Trust your instincts")
+This project was made as part of my 1st year CSE course.
+It is a console-based Python application focused on women safety.
 
-def main():
-    print("==========================")
-    print(" WOMEN SAFETY ALERT SYSTEM")
-    print("==========================")
-    
-    while True:
-        print("\n1. Trigger SOS Alert")
-        print("2. View Safety Tips")
-        print("3. Exit")
-        
-        choice = input("\nEnter choice (1/2/3): ").strip()
-        
-        if choice == "1":
-            sos_alert()
-        elif choice == "2":
-            show_tips()
-        elif choice == "3":
-            print("Stay safe!")
-            break
-        else:
-            print("Invalid choice. Try again.")
+---
 
-if __name__ == "__main__":
-    main()
+# Features
+
+- One-key SOS alert trigger
+- Displays emergency contact details
+- Shows important safety tips
+- Saves every alert to a log file with date and time
+
+---
+
+## Technologies Used
+
+- Python 3
+- datetime module (built-in)
+- File Handling
+
+
+
+## How to Run
+
+1. Install Python from https://python.org
+2. Download `safety_alert.py`
+3. Open terminal and run:
+   python safety_alert.py
+
+---
+
+# Menu Options
+
+| Option | Action |
+
+| 1 | Trigger SOS Alert |
+| 2 | View Safety Tips |
+| 3 | Exit |
+
+---
+
+## Future Improvements
+
+- Send automatic email to emergency contact
+- Fetch live GPS location
+- SMS alert using Twilio API
+- GUI using Tkinter
+
+---
+
+##  Author
+
+**Your Name**  
+1st Year CSE Student  
+Your College Name
+
+---
+
+## 📌 Note
+
+This is a beginner-level project made for educational purposes.
