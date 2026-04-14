@@ -59,7 +59,7 @@ It is a console-based Python application focused on women safety.
 
 ##  Author
 
-**Your Name**  
+Rishav Singh
 1st Year CSE Student  
 Your College Name
 
