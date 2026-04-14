@@ -61,7 +61,7 @@ It is a console-based Python application focused on women safety.
 
 Rishav Singh
 1st Year CSE Student  
-Your College Name
+Shri Mata Vaishno Devi University 
 
 ---
 
